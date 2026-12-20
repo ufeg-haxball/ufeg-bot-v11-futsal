@@ -1,0 +1,16 @@
+module.exports = Object.freeze({
+  littleMatchPlayerCount: 2,
+  formationPlayerCount: 14,
+  littleMatchScoreLimit: 3,
+  maxPlayersPerTeam: 11,
+  captainSignupSeconds: 10,
+  captainExclusiveSeconds: 60,
+  playerPickTimeoutSeconds: 20,
+  formationMinPlayerCount: 14,
+  matchStartDelaySeconds: 3,
+  matchDurationMinutes: 10,
+  mapTransitionMs: 1000,
+  postMatchDelayMs: 5000,
+  forfeitPlayerCount: 0,
+  shootoutForfeitPlayerCount: 0,
+});
